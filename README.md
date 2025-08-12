@@ -1,4 +1,4 @@
-Here's a professional and informative `README.md` file in English for your AI agent project:
+
 
 ---
 
